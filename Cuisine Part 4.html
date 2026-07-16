@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Cuisine Part 4</title>
+    <style>
+        h1 {
+            font-style: italic;
+            color: grey;
+            text-align: center;
+            font-family: sans-serif;
+            border: 5px solid white;
+        }
+
+        #About-Cuisine-of-India {
+            background-color: cadetblue;
+            color: white;
+            text-align: center;
+            border: 15px solid cadetblue;
+            width: 60%;
+            padding: 15px;
+            position: absolute;
+            z-index: 5;
+            top: 0;
+            margin-left: 250px;
+            margin-top: 150px;
+        }
+
+        #list {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            color: grey;
+            align-items: center;
+            text-transform: uppercase;
+            font-family: 'Arial', Arial;
+            font-weight: 600;
+            background-color: blanchedalmond;
+            height: 50px;
+            text-align: center;
+        }
+
+        .heading {
+            color: brown;
+            background-color: khaki;
+            text-align: center;
+            font-family: sans-serif;
+            width: 100%;
+        }
+
+        .content {
+            background-color: rgb(255, 235, 254);
+            width: 80%;
+            padding: 20px;
+            gap: 15px;
+            margin: 20px auto;
+            display: flex;
+            align-items: flex-start;
+            text-align: center;
+        }
+
+        .content img {
+            width: 300px;
+            height: 240px;
+        }
+
+        .text {
+            flex: 1;
+            line-height: 1.6;
+            text-align: left;
+
+        }
+
+        .hero {
+            position: relative;
+        }
+
+        #hero {
+            position: relative;
+            height: 500px;
+            width: 100%;
+            padding-bottom: 10px;
+            opacity: 0.65;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            align-items: center;
+            flex: 1;
+            text-align: center;
+        }
+
+        footer {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            grid-area: footer;
+
+        }
+
+        .column1 {
+            margin: 10px;
+            grid-area: column1;
+        }
+
+        .column2 {
+            margin: 10px;
+            grid-area: column2;
+            background-color: rgb(255, 235, 254);
+            padding: 20px;
+        }
+
+        .columns {
+            display: grid;
+            grid-template-columns: 75% 25%;
+            gap: 30px;
+            grid-template-areas:
+                'column1 column2'
+                'footer footer';
+        }
+
+        .heading1 {
+            font-family: sans-serif;
+            text-align: center;
+            color: brown;
+            background-color: khaki;
+            width: 100%;
+            align-items: center;
+
+        }
+
+        .heading2 {
+            font-family: sans-serif;
+            color: white;
+            background-color: rgba(0, 139, 139, 0.582);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Indian Cuisines</h1>
+    <div class="hero">
+        <img id="hero" src="images (6).jfif" alt="Spices">
+        <p id="About-Cuisine-of-India"> Indian cuisine is a vibrant, diverse tapestry of flavors deeply rooted
+            in a
+            rich
+            history of aromatic spice blends. <br> It harmonizes six fundamental tastes—sweet, salty, bitter,
+            sour,
+            astringent, and spicy. <br> This
+            celebrated heritage seamlessly balances vegetarian traditions with a vast, mouthwatering array of
+            regional
+            specialties. <br> From the creamy, tandoori-grilled delights of the north to the fiery,
+            coconut-infused
+            seafood
+            staples of the south, every plate tells a story of local climate and geography. <br> Staples like
+            aromatic
+            basmati rice, warm flatbreads, and protein-rich lentils provide a comforting foundation to daily
+            meals.
+        </p>
+    </div>
+    <div id="list">
+        <div class="l"> Bengali </div>
+        <div class="l"> Gujrati </div>
+        <div class="l"> Mughlai </div>
+        <div class="l"> Panjabi </div>
+        <div class="l"> South Indian </div>
+    </div>
+    <div class="columns">
+        <div class="column1">
+            <h2 class="heading">Bengali Food</h2>
+            <div class="content">
+                <img src="images (5).jfif" alt="Image" height="200" width="200">
+                <div class="text">Bengali cuisine is famous for its perfect balance of sweet and spicy flavors.Fresh
+                    river
+                    fish like Hilsa and traditional mustard paste (Shorshe) are staple ingredients.Every meal follows a
+                    strict multi-course structure, starting with bitters
+                    and ending with sweets.Iconic desserts like Rosogolla and Mishti Doi are celebrated worldwide for
+                    their
+                    rich taste.The
+                    unique Panch Phoron (five-spice mix) gives Bengali dishes their distinct aromatic identity.</p>
+                </div>
+            </div>
+            <h2 class="heading">Gujrati Food</h2>
+            <div class="content">
+                <img src="download (61).jfif" alt="Image" height="200" width="200">
+                <div class="text">Gujarati cuisine is renowned for its perfect, delicate balance of sweet, salty, sour,
+                    and
+                    spicy flavors in every dish. Heavily influenced by Jain and Hindu traditions, the food is
+                    predominantly
+                    vegetarian and makes brilliant use of
+                    lentils, seasonal vegetables, and gram flour. Meals often feature a variety of textures alongside
+                    staples like dhokla
+                    (steamed savory cakes), thepla (spiced flatbread), and undhiyu (mixed vegetable casserole).</p>
+                </div>
+            </div>
+            <h2 class="heading">Mughlai Food</h2>
+            <div class="content">
+                <img src="download (62).jfif" alt="Image" height="200" width="200">
+                <div class="text">Mughlai food is a rich, aromatic culinary style developed in the royal kitchens of the
+                    Mughal Empire, blending Central Asian and Persian cooking techniques with Indian spices. The cuisine
+                    is
+                    famous for its rich, indulgent gravies made with ingredients like heavy cream, yogurt, ghee
+                    (clarified
+                    butter), and crushed nuts. Meals are typically paired with leavened breads.</p>
+                </div>
+            </div>
+            <h2 class="heading">Punjabi Food</h2>
+            <div class="content">
+                <img src="download (63).jfif" alt="Image" height="200" width="200">
+                <div class="text">Punjabi food is a robust, flavor-packed cuisine famous for its heavy use of dairy
+                    (ghee,
+                    butter), rich gravies, and earthy spices. It heavily features hearty grains like wheat and maize, as
+                    well as a wide array of slow-cooked
+                    lentils.Signature dishes include savory staples like Sarson ka Saag with Makki di Roti, Chole
+                    Bhature,
+                    and rich poultry
+                    or dairy curries cooked in a traditional tandoor clay oven.</p>
+                </div>
+            </div>
+            <h2 class="heading">South Indian Food</h2>
+            <div class="content">
+                <img src="download (64).jfif" alt="Image" height="200" width="200">
+                <div class="text">South Indian cuisine is largely defined by its core staples: rice, lentils, coconut,
+                    and
+                    aromatic spices. Cooking techniques heavily feature steaming and fermenting, resulting in popular
+                    breakfast classics like spongy idli and crispy
+                    dosa. Meals frequently pair these dishes with sambar (a vegetable stew) and fresh coconut chutney.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="column2">
+            <h2 class="heading1">Popular Foods</h2>
+            <h3 class="heading2">North Indian</h3>
+            <ul>
+                <li>Chhole bhature</li>
+                <li>Samosa</li>
+                <li>Jalebi</li>
+                <li>Dahi Bhala</li>
+            </ul>
+            <h3 class="heading2">South Indian</h3>
+            <ul>
+                <li>Idli</li>
+                <li>Masala Dosa</li>
+                <li>Pongal</li>
+                <li>Bisi Bele Bhath</li>
+            </ul>
+            <h3 class="heading2">Mughlai</h3>
+            <ul>
+                <li>Chicken Biryani</li>
+                <li>Buter Chicken</li>
+                <li>Rogan Josh</li>
+            </ul>
+        </div>
+    </div>
+    <nav>
+        <a
+            href="https://www.google.com/search?q=cuisine+of+india&rlz=1C1CHBF_enPK1097PK1097&oq=Cuisine+of+In&gs_lcrp=EgZjaHJvbWUqBwgAEAAYgAQyBwgAEAAYgAQyBggBEEUYOTIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQABiABDIHCAkQABiABNIBCjIwNjExajBqMTWoAgiwAgHxBQTq59-jm8gK8QUE6uffo5vICg&sourceid=chrome&source=chrome.rb&ie=UTF-8">1.Cuisines
+            of India </a>
+        <a
+            href="https://www.google.com/search?q=Bengali+food&rlz=1C1CHBF_enPK1097PK1097&biw=1517&bih=712&sca_esv=c2fc944e0d4193fe&sxsrf=APpeQnukX5AcDOLMOQ4gEDl6PUkgNkeMTQ%3A1783526396094&ei=_HNOarOyBcLZi-gP2fmI0AQ&ved=0ahUKEwizoKXKucOVAxXC7AIHHdk8AkoQ4dUDCBA&oq=Bengali+food&gs_lp=Egxnd3Mtd2l6LXNlcnAiDEJlbmdhbGkgZm9vZDIEEAAYRzIEEAAYRzIEEAAYRzIEEAAYRzIEEAAYRzIEEAAYRzIEEAAYRzIEEAAYR0jdE1C2Bli2BnABeAKQAQCYAQCgAQCqAQC4AQzIAQD4AQGYAgKgAl_CAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICDhAAGOQCGNYEGLAD2AEBwgITEC4YgAQYigUYQxjIAxiwA9gBAZgDAOIDBRIBMSBAiAYBkAYIugYGCAEQARgJkgcBMqAHALIHALgHAMIHBzMtMS4wLjHIB1KACAE&sclient=gws-wiz-serp">2.Bengali</a>
+        <a
+            href="https://www.google.com/search?q=Gujrati+food&rlz=1C1CHBF_enPK1097PK1097&biw=1517&bih=712&sca_esv=c2fc944e0d4193fe&sxsrf=APpeQnuqTNkrqTcXM2X6ydb0tBVC98Id6w%3A1783526403750&ei=A3ROaruxLZ2zi-gP5py1uAk&ved=0ahUKEwj7vvjNucOVAxWd2QIHHWZODZcQ4dUDCBA&oq=Gujrati+food&gs_lp=Egxnd3Mtd2l6LXNlcnAiDEd1anJhdGkgZm9vZDILEAAYgAQYigUYkQIyCxAAGIAEGIoFGJECMgsQABiABBiKBRiRAjILEAAYgAQYigUYkQIyCRAAGIAEGAoYCzIJEAAYgAQYChgLMgkQABiABBgKGAsyCRAAGIAEGAoYCzIJEAAYgAQYChgLMgkQABiABBgKGAtIy0JQxBJYhTFwAXgBkAEAmAH5AaABrBOqAQQyLTExuAEMyAEA-AEBmAIIoAKwDcICChAAGEcY1gQYsAPCAg0QABiABBiKBRhDGLADwgIOEAAY5AIY1gQYsAPYAQHCAhMQLhiABBiKBRhDGMgDGLAD2AEBwgIHECMYsQIYJ8ICChAAGIAEGIoFGEPCAg0QLhiABBjHARjRAxgKwgIGEAAYBxgewgIFEAAYgATCAgUQLhiABMICCBAAGAgYBxgewgILEAAYgAQYigUYhgPCAgUQABjvBcICCBAAGIAEGKIEwgIHEAAYgAQYDZgDAIgGAZAGEroGBggBEAEYCZIHBTEuMC43oAfwULIHAzItN7gHow3CBwUyLTEuN8gHZoAIAQ&sclient=gws-wiz-serp">3.Gujrati</a>
+        <a
+            href="https://www.google.com/search?q=Mughlai+food&rlz=1C1CHBF_enPK1097PK1097&biw=1517&bih=712&sca_esv=c2fc944e0d4193fe&sxsrf=APpeQntv-3CjlHB0wlAQtye0sDKCX3wSoA%3A1783526622675&ei=3nROatfpKLfAi-gP9aiyoQk&ved=0ahUKEwjX0Kq2usOVAxU34AIHHXWULJQQ4dUDCBA&oq=Mughlai+food&gs_lp=Egxnd3Mtd2l6LXNlcnAiDE11Z2hsYWkgZm9vZDILEAAYgAQYigUYkQIyBRAAGIAEMgYQABgHGB4yBhAAGAcYHjILEAAYgAQYigUYkQIyBhAAGAcYHjIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARIj0BQzAhYgy5wAXgBkAEAmAGJB6ABizWqAQsyLTUuMC4xLjMuNLgBDMgBAPgBAZgCBaACjhDCAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICDhAAGOQCGNYEGLAD2AEBwgITEC4YgAQYigUYQxjIAxiwA9gBAcICCBAAGAcYHhgKwgIQEAAYgAQYigUYQxixAxiDAcICDRAAGIAEGIoFGEMYsQPCAhAQLhiABBiKBRhDGMcBGNEDwgIKEAAYgAQYigUYQ5gDAOIDBRIBMSBAiAYBkAYTugYGCAEQARgJkgcLMS4wLjIuNS0xLjGgB_pCsgcJMi0yLjUtMS4xuAf1D8IHBzItMS4zLjHIB0KACAE&sclient=gws-wiz-serp">4.Mugjlai</a>
+        <a
+            href="https://www.google.com/search?q=punjabi+food&rlz=1C1CHBF_enPK1097PK1097&biw=1517&bih=712&sca_esv=c2fc944e0d4193fe&sxsrf=APpeQnuastq_kV5YBOV310Y57SqwgbIY8Q%3A1783526682482&ei=GnVOaqT4HIyui-gPiPKvuQU&oq=pujabi+food&gs_lp=Egxnd3Mtd2l6LXNlcnAiC3B1amFiaSBmb29kKgIIADILEAAYgAQYigUYkQIyCxAAGIAEGIoFGJECMgsQABiABBiKBRiRAjILEAAYgAQYigUYkQIyCxAAGIAEGIoFGJECMgkQABiABBgKGAsyCRAAGIAEGAoYCzIJEAAYgAQYChgLMgkQABiABBgKGAsyCRAAGIAEGAoYC0iablDtDVi7T3ACeAGQAQCYAesCoAH2FaoBBTItOS4yuAEByAEA-AEBmAIKoALAEMICChAAGEcY1gQYsAPCAg0QABiABBiKBRhDGLADwgIOEAAY5AIY1gQYsAPYAQHCAhMQLhiABBiKBRhDGMgDGLAD2AEBwgITEC4YQxiABBiKBRjIAxiwA9gBAcICChAAGIAEGIoFGEPCAg0QLhiABBjHARjRAxgKwgIGEAAYBxgewgIFEAAYgATCAgoQABiABBgUGIcCwgIIEAAYCBgHGB7CAgYQABgeGArCAgQQABgewgIGEAAYBRgewgIIEAAYBRgeGArCAgYQABgIGB7CAgsQABiABBiKBRiGA8ICCBAAGIAEGKIEwgIFEAAY7wXCAgcQABiABBgNwgIGEAAYHhgNmAMAiAYBkAYTugYGCAEQARgJkgcHMi4wLjYuMqAH7ESyBwUyLTYuMrgHphDCBwUyLTQuNsgHV4AIAQ&sclient=gws-wiz-serp">5.Punjabi</a>
+        <a
+            href="https://www.google.com/search?q=south+indian+food&rlz=1C1CHBF_enPK1097PK1097&biw=1517&bih=712&sca_esv=c2fc944e0d4193fe&sxsrf=APpeQnuSGA1DU2ny4VKkipBcVDm07Ftlxg%3A1783528378299&ei=untOarDuEauskdUPoO7RoA8&oq=South+Idain+food&gs_lp=Egxnd3Mtd2l6LXNlcnAiEFNvdXRoIElkYWluIGZvb2QqAggAMgcQABiABBgNMgcQABiABBgNMgcQABiABBgNMgcQABiABBgNMg0QLhiABBgNGMcBGK8BMgcQABiABBgNMgcQABiABBgNMgcQABiABBgNMgcQABiABBgNMgcQABiABBgNSPt8UK8OWP5qcAF4AZABAJgBggKgAbghqgEEMi0xObgBAcgBAPgBAZgCEKACnRzCAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICCxAAGIAEGIoFGJECwgIJEAAYgAQYChgLwgIHECMYsAIYJ8ICChAAGIAEGIoFGEPCAg0QLhiABBjHARjRAxgKwgIGEAAYBxgewgIFEAAYgATCAhAQABiABBiKBRhDGLEDGIMBwgINEAAYgAQYigUYQxixA8ICEBAuGIAEGIoFGEMYxwEY0QOYAwCIBgGQBgqSBwYxLjAuMTWgB7OEAbIHBDItMTW4B5YcwgcHMi04LjcuMcgHlAGACAE&sclient=gws-wiz-serp">6.South
+            Indian</a>
+    </nav>
+    <footer>
+        <p>Made By: MeyaBlueHeen</p>
+        <p>Date: 08/07/2026</p>
+    </footer>
+</body>
+
+</html>
